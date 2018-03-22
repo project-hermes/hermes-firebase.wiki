@@ -1,0 +1,1 @@
+Sensor -> Particle Cloud -> Google Pub/Sub -> Firebase Function -> Firestore
